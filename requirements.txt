@@ -1,0 +1,11 @@
+# Core LangChain
+langchain
+langchain-community
+langchain-chroma
+# LLM Provider
+groq
+# Embeddings
+sentence-transformers
+# Data Loading
+python-dotenv
+pypdf2
